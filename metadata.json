@@ -1,0 +1,6 @@
+{
+  "name": "Prompt Library v1 – AI Customer Support Prompt Generator",
+  "description": "Professional SaaS application to build reusable customer support AI prompt templates, generate AI support responses, manage history, and analyze prompt performance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
